@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi there! 👋
 
-<!--
-**bitcorrupt/bitcorrupt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student passionate about logic, backend development, and clean design.
 
-Here are some ideas to get you started:
+**🛠️ My Tech Stack:**
+* **Languages:** C#, C++, Python, SQL
+* **Web:** HTML, CSS
+* **Tools:** Visual Studio, Git, .NET Framework
+* **Design:** Canva UI/UX
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🔭 I’m currently working on:**
+
+* **Data-Driven Development:** Implementing efficient algorithms and secure database management systems using .NET Framework and T-SQL.
+
+**📫 How to reach me:**
+* LinkedIn https://www.linkedin.com/in/kashaf-jan-69a9ba352?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+* Email kashafjan239@gmail.com
